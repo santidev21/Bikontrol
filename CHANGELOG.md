@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.8.1](https://github.com/santidev21/Bikontrol/compare/v0.8.0...v0.8.1) (2026-12-21)
+
+
+### Bug Fixes
+
+* **deps:** pin Microsoft.Bcl.Cryptography to 10.0.16 (CVE-2026-128145) ([#144](https://github.com/santidev21/Bikontrol/issues/144)) ([dc99bf9](https://github.com/santidev21/Bikontrol/commit/dc99bf98ed4dc17e5886caad135ca8b58e8ecdf6))
+
 ## [0.8.0](https://github.com/santidev21/Bikontrol/compare/v0.7.0...v0.8.0) (2026-10-30)
 
 
